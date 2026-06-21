@@ -1,0 +1,12 @@
+[package]
+name = "xfs-healer"
+version = "7.0.1"
+edition = "2021"
+description = "XFS filesystem health monitor and repair daemon"
+
+[[bin]]
+name = "xfs_healer"
+path = "src/healer.rs"
+
+[dependencies]
+libc = "0.2"
